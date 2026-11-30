@@ -6,7 +6,13 @@
     <description>Recent news from the Rendeiro Lab</description>
     <language>en-us</language>
     <atom:link href="https://rendeiro.group/news/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 16 Nov 2026 11:24:42 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:41:34 -0000</lastBuildDate>
+    <item>
+      <title>Andre speaks at the Annual Meeting of the Austrian Society for Rheumatology &amp; Rehabilitation</title>
+      <guid isPermaLink="false">Andre speaks at the Annual Meeting of the Austrian Society for Rheumatology &amp; Rehabilitation2026-11-26</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Andre gave a talk at the 2026 Annual Meeting of the Austrian Society for Rheumatology &amp; Rehabilitation (ÖGR) , held from November 26th to 28th at the Tech Gate Vienna. In the session "AIming for the truth", chaired by Anela Tosevska and Peter Mandl, Andre presented "Understanding the Big Picture", alongside talks by Vincenzo Venerito on using AI to predict rheumatic and musculoskeletal diseases and by Thiusius Savarimuthu on whether robots can become rheumatologists. Thank you to the organizers </description>
+    </item>
     <item>
       <title>Our group organized the CeMM 2026 Bioinformatics and Programming course: now in Python!</title>
       <guid isPermaLink="false">Our group organized the CeMM 2026 Bioinformatics and Programming course: now in Python!2026-11-06</guid>
@@ -150,12 +156,6 @@
       <guid isPermaLink="false">Our lab received the Beyond the Journal Award for Open Science!2026-02-26</guid>
       <pubDate>Thu, 26 Feb 2026 00:00:00 -0000</pubDate>
       <description>We are honored to receive the Experiment Foundation 's Beyond the Journal Award, recognizing scientists pushing the boundaries of open science. The award acknowledges our commitment to transparency through our publicly hosted , open-source lab manual that makes internal workflows and computational practices reusable by the community. We are grateful for this recognition and remain committed to embedding reproducibility into our daily research culture. Read more about the award and the other awar</description>
-    </item>
-    <item>
-      <title>Clemens joins the lab!</title>
-      <guid isPermaLink="false">Clemens joins the lab!2026-01-19</guid>
-      <pubDate>Mon, 19 Jan 2026 00:00:00 -0000</pubDate>
-      <description>Clemens Kohl joins the lab as a postdoctoral researcher. After studying Food Science and Biotechnology in Vienna, he did a Master at ETH Zürich in Basel, Switzerland, and a PhD in Bioinformatics at the Max Planck Institute for Molecular Genetics in Berlin, Germany. With a strong background in single-cell analysis and clustering methods the lab will gain a major bridge to the genomics and single-cell field, as well as a close connection to the group of Georg Busslinger at the Medical University o</description>
     </item>
   </channel>
 </rss>

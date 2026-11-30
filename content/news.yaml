@@ -6,6 +6,14 @@ news:
   outro: ""
   news:
     - date: 2026-11-26
+      title: "Iva gives a talk at the ISTA Young Scientist Symposium 2026"
+      description: |
+        <p>Iva presented her work at the <a href="https://yss.pages.ist.ac.at/">Young Scientist Symposium 2026</a> at the Institute of Science and Technology Austria (ISTA) in Klosterneuburg, held on November 26th and 27th under the theme "Dissecting Intelligence: Complexity Across Systems".</p>
+        <p>Iva's abstract was selected for a talk, "Human organs as complex systems: remodeling and resilience across the lifespan", and she also presented it as a poster. She showed how H&E-UTAG, our unsupervised AI framework for whole-slide images, identifies recurrent microanatomical domains across 40 human tissues, how these domains are remodeled with age, and how healthy aging and subclinical disease change different compartments of the same organ. Read more in our <a href="https://doi.org/10.1101/2025.10.13.682110">preprint</a>.</p>
+        <p>Congratulations, Iva, and thank you to the student organizers at ISTA for a great symposium!</p>
+      img: 2026-11-26-yss_ista.webp
+      img_alt: "Cover of the abstract book of the ISTA Young Scientist Symposium 2026, \"Dissecting Intelligence: Complexity Across Systems\"."
+    - date: 2026-11-26
       title: "Andre speaks at the Annual Meeting of the Austrian Society for Rheumatology & Rehabilitation"
       description: |
         <p>Andre gave a talk at the <a href="https://rheumatologie.at/aerzte/ausbildung/jahrestagung">2026 Annual Meeting of the Austrian Society for Rheumatology & Rehabilitation (ÖGR)</a>, held from November 26th to 28th at the Tech Gate Vienna.</p>

@@ -5,6 +5,14 @@ news:
   content: "News from our lab:"
   outro: ""
   news:
+    - date: 2026-11-26
+      title: "Andre speaks at the Annual Meeting of the Austrian Society for Rheumatology & Rehabilitation"
+      description: |
+        <p>Andre gave a talk at the <a href="https://rheumatologie.at/aerzte/ausbildung/jahrestagung">2026 Annual Meeting of the Austrian Society for Rheumatology & Rehabilitation (ÖGR)</a>, held from November 26th to 28th at the Tech Gate Vienna.</p>
+        <p>In the session "AIming for the truth", chaired by Anela Tosevska and Peter Mandl, Andre presented "Understanding the Big Picture", alongside talks by Vincenzo Venerito on using AI to predict rheumatic and musculoskeletal diseases and by Thiusius Savarimuthu on whether robots can become rheumatologists.</p>
+        <p>Thank you to the organizers for the invitation and to the rheumatology community for a great exchange!</p>
+      img: 2026-11-26-oegr_jahrestagung.webp
+      img_alt: "Cover of the programme of the 2026 Annual Meeting of the Austrian Society for Rheumatology & Rehabilitation (ÖGR), 26–28 November 2026 at Tech Gate Vienna, showing three figure skaters with highlighted joints."
     - date: 2026-11-06
       title: "Our group organized the CeMM 2026 Bioinformatics and Programming course: now in Python!"
       description: |

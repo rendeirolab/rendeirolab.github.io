@@ -6,7 +6,13 @@
     <description>Recent news from the Rendeiro Lab</description>
     <language>en-us</language>
     <atom:link href="https://rendeiro.group/news/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 20:41:34 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:43:42 -0000</lastBuildDate>
+    <item>
+      <title>Iva gives a talk at the ISTA Young Scientist Symposium 2026</title>
+      <guid isPermaLink="false">Iva gives a talk at the ISTA Young Scientist Symposium 20262026-11-26</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Iva presented her work at the Young Scientist Symposium 2026 at the Institute of Science and Technology Austria (ISTA) in Klosterneuburg, held on November 26th and 27th under the theme "Dissecting Intelligence: Complexity Across Systems". Iva's abstract was selected for a talk, "Human organs as complex systems: remodeling and resilience across the lifespan", and she also presented it as a poster. She showed how H&amp;E-UTAG, our unsupervised AI framework for whole-slide images, identifies recurrent </description>
+    </item>
     <item>
       <title>Andre speaks at the Annual Meeting of the Austrian Society for Rheumatology &amp; Rehabilitation</title>
       <guid isPermaLink="false">Andre speaks at the Annual Meeting of the Austrian Society for Rheumatology &amp; Rehabilitation2026-11-26</guid>
@@ -150,12 +156,6 @@
       <guid isPermaLink="false">LazySlide is now published in Nature Methods!2026-03-25</guid>
       <pubDate>Wed, 25 Mar 2026 00:00:00 -0000</pubDate>
       <description>Our framework for accessible and interoperable whole slide image analysis is now published in Nature Methods . This work was led by Yimin Zheng, who developed the core architecture enabling scverse-compatible analysis of histopathological images at scale. LazySlide brings the interoperability and efficiency of single-cell genomics workflows to computational pathology, lowering barriers for researchers across disciplines. Check out the documentation at lazyslide.readthedocs.io and the code at Git</description>
-    </item>
-    <item>
-      <title>Our lab received the Beyond the Journal Award for Open Science!</title>
-      <guid isPermaLink="false">Our lab received the Beyond the Journal Award for Open Science!2026-02-26</guid>
-      <pubDate>Thu, 26 Feb 2026 00:00:00 -0000</pubDate>
-      <description>We are honored to receive the Experiment Foundation 's Beyond the Journal Award, recognizing scientists pushing the boundaries of open science. The award acknowledges our commitment to transparency through our publicly hosted , open-source lab manual that makes internal workflows and computational practices reusable by the community. We are grateful for this recognition and remain committed to embedding reproducibility into our daily research culture. Read more about the award and the other awar</description>
     </item>
   </channel>
 </rss>

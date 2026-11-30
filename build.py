@@ -13,7 +13,6 @@
 
 import argparse
 from pathlib import Path
-import os
 import shutil
 import xml.etree.cElementTree as ET
 from datetime import datetime
@@ -112,11 +111,10 @@ def build_all_pages():
     build_cool_papers_insights(environment)
     build_news_insights(environment)
 
-    # if local, copy assets folder to build
-    if not os.getenv("GITHUB_ACTIONS"):
-        if (build_dir / "assets").exists():
-            shutil.rmtree(build_dir / "assets")
-        shutil.copytree("assets", build_dir / "assets")
+    # copy assets folder to build (served from GitHub Pages; jsDelivr caps repos at 50 MB)
+    if (build_dir / "assets").exists():
+        shutil.rmtree(build_dir / "assets")
+    shutil.copytree("assets", build_dir / "assets")
 
 
 def build_posts():

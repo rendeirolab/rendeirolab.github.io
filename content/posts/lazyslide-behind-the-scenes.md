@@ -142,7 +142,7 @@ probabilities = zs.tl.zero_shot_score(
 This is transformative for rare diseases or novel phenotypes where labeled data simply doesn't exist.
 <p align="center">
     <picture align="center">
-        <img src="https://cdn.jsdelivr.net/gh/rendeirolab/rendeirolab.github.io@main/assets/img/2026-02-XX-zero-shot-result.png" alt="zero-shot-result" width="60%">
+        <img src="https://rendeiro.group/assets/img/2026-02-XX-zero-shot-result.png" alt="zero-shot-result" width="60%">
     </picture>
 </p>
 
@@ -170,7 +170,7 @@ For example, in our analysis of human artery slides from the GTEx project, we de
 
 <p align="center">
     <picture align="center">
-        <img src="https://cdn.jsdelivr.net/gh/rendeirolab/rendeirolab.github.io@main/assets/img/2026-02-XX-text-similarity-results.png" alt="text-similarity-results" width="80%">
+        <img src="https://rendeiro.group/assets/img/2026-02-XX-text-similarity-results.png" alt="text-similarity-results" width="80%">
     </picture>
 </p>
 
@@ -182,7 +182,7 @@ Moreover, LazySlide can predict protein expressions from HE images. This opens p
 
 <p align="center">
     <picture align="center">
-        <img src="https://cdn.jsdelivr.net/gh/rendeirolab/rendeirolab.github.io@main/assets/img/2026-02-XX-rna-seq-integration.png" alt="rna-seq-integration" width="80%">
+        <img src="https://rendeiro.group/assets/img/2026-02-XX-rna-seq-integration.png" alt="rna-seq-integration" width="80%">
     </picture>
 </p>
 
@@ -198,7 +198,7 @@ The results show that LazySlide achieves comparable or superior classification a
 
 <p align="center">
     <picture align="center">
-        <img src="https://cdn.jsdelivr.net/gh/rendeirolab/rendeirolab.github.io@main/assets/img/2026-02-XX-benchmark.png" alt="benchmark" width="80%">
+        <img src="https://rendeiro.group/assets/img/2026-02-XX-benchmark.png" alt="benchmark" width="80%">
     </picture>
 </p>
 
@@ -225,7 +225,7 @@ And yes, we made stickers. Very cool stickers. The sloth mascot has been a hit.
 
 <p align="center">
     <picture align="center">
-        <img src="https://cdn.jsdelivr.net/gh/rendeirolab/rendeirolab.github.io@main/assets/img/2026-02-XX-lazyslide-stickers.jpg" alt="lazyslide-sticker" width="80%">
+        <img src="https://rendeiro.group/assets/img/2026-02-XX-lazyslide-stickers.jpg" alt="lazyslide-sticker" width="80%">
     </picture>
 </p>
 

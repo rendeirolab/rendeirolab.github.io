@@ -11,7 +11,7 @@ team:
     </p>
     <p>Read more about it <a href='/contact/'>here</a>.</p>
   members:
-    # photo: assets/img/empty_bubble_photo_1.png
+    # photo: assets/img/empty_bubble_photo_1.webp
     # photo: assets/img/empty_bubble_photo_2.png
     arendeiro:
       name: Andre Rendeiro

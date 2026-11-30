@@ -38,7 +38,7 @@ After a long stretch of feature extraction, we finally ran dimensionality reduct
 
 <p align="center">
     <picture align="center">
-        <img src="https://rendeiro.group/assets/img/2026-08-14-tissue_clocks-Fig1c.png" alt="UMAP of 25,000 whole slide images colored by organ and age" width="80%">
+        <img src="https://rendeiro.group/assets/img/2026-08-14-tissue_clocks-Fig1c.webp" alt="UMAP of 25,000 whole slide images colored by organ and age" width="80%">
     </picture>
 </p>
 
@@ -46,7 +46,7 @@ But a Eureka moment is just a hypothesis with good vibes. We spent over six mont
 
 <p align="center">
     <picture align="center">
-        <img src="https://rendeiro.group/assets/img/2026-08-14-tissue_clocks-Fig1d.png" alt="Conceptual scheme of a tissue clock: predicting age from image features, and the age gap" style="max-width: 60%; max-height: 390px;">
+        <img src="https://rendeiro.group/assets/img/2026-08-14-tissue_clocks-Fig1d.webp" alt="Conceptual scheme of a tissue clock: predicting age from image features, and the age gap" style="max-width: 60%; max-height: 390px;">
     </picture>
 </p>
 
@@ -58,7 +58,7 @@ The clocks themselves are only interesting if the *age gaps* — the residuals b
 
 <p align="center">
     <picture align="center">
-        <img src="https://rendeiro.group/assets/img/2026-08-14-tissue_clocks-Fig1j.png" alt="Age gaps decoupled from chronological age" style="max-width: 80%; max-height: 390px;">
+        <img src="https://rendeiro.group/assets/img/2026-08-14-tissue_clocks-Fig1j.webp" alt="Age gaps decoupled from chronological age" style="max-width: 80%; max-height: 390px;">
     </picture>
 </p>
 
@@ -80,7 +80,7 @@ This was a tall order. Most regression models happily output Gaussian values cen
 
 <p align="center">
     <picture align="center">
-        <img src="https://rendeiro.group/assets/img/2026-08-14-tissue_clocks-Fig5.png" alt="Strategy to predict tissue age gaps from blood and disease associations" width="80%">
+        <img src="https://rendeiro.group/assets/img/2026-08-14-tissue_clocks-Fig5.webp" alt="Strategy to predict tissue age gaps from blood and disease associations" width="80%">
     </picture>
 </p>
 

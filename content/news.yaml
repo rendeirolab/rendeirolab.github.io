@@ -5,6 +5,18 @@ news:
   content: "News from our lab:"
   outro: ""
   news:
+    - date: 2026-12-09
+      title: "Andre writes about aging research for the Young Academy blog in Der Standard"
+      description: |
+        <p>Andre wrote a guest post for the Junge-Akademie-Blog of the <a href="https://www.oeaw.ac.at/en/ya">Young Academy of the Austrian Academy of Sciences (ÖAW)</a> in the Austrian newspaper Der Standard: <a href="https://www.derstandard.at/story/3000000352350/was-hilft-wirklich-gegen-das-altern">"Was hilft wirklich gegen das Altern?"</a> ("What really helps against aging?").</p>
+        <p>The post explains how aging can be measured, from the hallmarks of aging and DNA methylation clocks to clocks built from blood proteins, and how our <a href="http://dx.doi.org/10.1038/s41591-026-04566-5">tissue clocks</a> read how old an organ looks from about 25,000 histology images of 40 tissues. It also discusses why some people age faster than others, and why not smoking, little alcohol, a balanced diet, exercise, good sleep and time with friends do more for healthy aging than any anti-aging pill.</p>
+        <blockquote class="blockquote">
+          <p>"Klingt fad, wirkt aber besser als jede Kapsel und kostet nichts."</p>
+          <footer class="blockquote-footer">"Sounds dull, but works better than any capsule and costs nothing."</footer>
+        </blockquote>
+        <p><a href="https://www.derstandard.at/story/3000000352350/was-hilft-wirklich-gegen-das-altern">Read the full post (in German) on derstandard.at</a>.</p>
+      img: https://at.staticfiles.at/img/meta/meta_image_1200x630-4d0796cf00.png
+      img_alt: The logo of the Der Standard newspaper
     - date: 2026-11-26
       title: "Iva gives a talk at the ISTA Young Scientist Symposium 2026"
       description: |

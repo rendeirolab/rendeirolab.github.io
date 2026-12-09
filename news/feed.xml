@@ -6,7 +6,13 @@
     <description>Recent news from the Rendeiro Lab</description>
     <language>en-us</language>
     <atom:link href="https://rendeiro.group/news/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 10:54:29 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:49:23 -0000</lastBuildDate>
+    <item>
+      <title>Andre writes about aging research for the Young Academy blog in Der Standard</title>
+      <guid isPermaLink="false">Andre writes about aging research for the Young Academy blog in Der Standard2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 -0000</pubDate>
+      <description>Andre wrote a guest post for the Junge-Akademie-Blog of the Young Academy of the Austrian Academy of Sciences (ÖAW) in the Austrian newspaper Der Standard: "Was hilft wirklich gegen das Altern?" ("What really helps against aging?"). The post explains how aging can be measured, from the hallmarks of aging and DNA methylation clocks to clocks built from blood proteins, and how our tissue clocks read how old an organ looks from about 25,000 histology images of 40 tissues. It also discusses why some</description>
+    </item>
     <item>
       <title>Iva gives a talk at the ISTA Young Scientist Symposium 2026</title>
       <guid isPermaLink="false">Iva gives a talk at the ISTA Young Scientist Symposium 20262026-11-26</guid>
@@ -150,12 +156,6 @@
       <guid isPermaLink="false">Andre elected to the Young Academy of the Austrian Academy of Sciences2026-03-26</guid>
       <pubDate>Thu, 26 Mar 2026 00:00:00 -0000</pubDate>
       <description>Andre has been elected as a member of the Young Academy of the Austrian Academy of Sciences (ÖAW) . The Young Academy brings together excellent early-career scientists from diverse disciplines to contribute to the Austrian scientific landscape and engage in interdisciplinary exchange and outreach. We are honored by this recognition and look forward to contributing to the Academy's mission.</description>
-    </item>
-    <item>
-      <title>LazySlide is now published in Nature Methods!</title>
-      <guid isPermaLink="false">LazySlide is now published in Nature Methods!2026-03-25</guid>
-      <pubDate>Wed, 25 Mar 2026 00:00:00 -0000</pubDate>
-      <description>Our framework for accessible and interoperable whole slide image analysis is now published in Nature Methods . This work was led by Yimin Zheng, who developed the core architecture enabling scverse-compatible analysis of histopathological images at scale. LazySlide brings the interoperability and efficiency of single-cell genomics workflows to computational pathology, lowering barriers for researchers across disciplines. Check out the documentation at lazyslide.readthedocs.io and the code at Git</description>
     </item>
   </channel>
 </rss>

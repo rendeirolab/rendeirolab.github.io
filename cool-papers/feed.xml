@@ -6,7 +6,327 @@
     <description>Recent interesting papers shared by the Rendeiro Lab team</description>
     <language>en-us</language>
     <atom:link href="https://rendeiro.group/cool-papers/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 20:51:22 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:54:28 -0000</lastBuildDate>
+    <item>
+      <title>A multimodal foundation model for tissue proteomics and morphology in cancer</title>
+      <link>https://arxiv.org/abs/2611.31451</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.31451</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Thu, 03 Dec 2026 16:07:54 +0100</pubDate>
+      <description>[arXiv]</description>
+    </item>
+    <item>
+      <title>UCell and pyUCell: single-cell gene signature scoring for R and Python</title>
+      <link>https://academic.oup.com/bioinformatics/article/42/2/btag055/8471616</link>
+      <guid isPermaLink="false">https://academic.oup.com/bioinformatics/article/42/2/btag055/8471616</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Thu, 03 Dec 2026 13:41:07 +0100</pubDate>
+      <description>[Oxford University Press] a faster and potentially better alternative to scanpy score genes function that could be used in many situations</description>
+    </item>
+    <item>
+      <title>Tissue reconstruction with generative AI</title>
+      <link>https://doi.org/10.1038/s41592-026-03332-2</link>
+      <guid isPermaLink="false">https://doi.org/10.1038/s41592-026-03332-2</guid>
+      <author>Ariadna Villanueva Marijuan</author>
+      <pubDate>Wed, 02 Dec 2026 12:40:27 +0100</pubDate>
+      <description>[Nature Methods]</description>
+    </item>
+    <item>
+      <title>Single-cell and spatial multi-omics mapping of human ovarian aging across young and menopausal transition</title>
+      <link>https://doi.org/10.64898/2026.11.12.765495</link>
+      <guid isPermaLink="false">https://doi.org/10.64898/2026.11.12.765495</guid>
+      <author>Ariadna Villanueva Marijuan</author>
+      <pubDate>Wed, 25 Nov 2026 11:14:30 +0100</pubDate>
+      <description>[bioRxiv]</description>
+    </item>
+    <item>
+      <title>spicyR enables robust, well-powered co-localisation tests in large spatial omics cohorts</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.11.17.767438v1?ct=</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.11.17.767438v1?ct=</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Fri, 20 Nov 2026 14:40:35 +0100</pubDate>
+      <description>[bioRxiv] good to have a look on how best to call interactions in space</description>
+    </item>
+    <item>
+      <title>Principles and assumptions underlying domain detection in spatial transcriptomics</title>
+      <link>https://www.nature.com/articles/s41588-026-02812-7</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s41588-026-02812-7</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Fri, 20 Nov 2026 14:39:04 +0100</pubDate>
+      <description>[Nature Genetics] maybe an interesting review on domain-finding methods for spatial trancriptomics</description>
+    </item>
+    <item>
+      <title>TileScope quantifies spatial gene expression relationships beyond colocalization</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.10.29.762851v1</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.10.29.762851v1</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Fri, 20 Nov 2026 14:36:54 +0100</pubDate>
+      <description>[bioRxiv] maybe relevant in light of Tamas' work on target prioritization</description>
+    </item>
+    <item>
+      <title>Virtual spatial transcriptomics links kidney histopathology to disease-associated molecular programs</title>
+      <link>https://www.medrxiv.org/content/10.64898/2026.11.17.26368273v1</link>
+      <guid isPermaLink="false">https://www.medrxiv.org/content/10.64898/2026.11.17.26368273v1</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Fri, 20 Nov 2026 14:35:58 +0100</pubDate>
+      <description>[medRxiv] new deepspot-m retrained for kidney tissue</description>
+    </item>
+    <item>
+      <title>Optimizing phenotype scale improves genetic analyses in large-scale biobanks</title>
+      <link>https://www.nature.com/articles/s41588-026-02826-1</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s41588-026-02826-1</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Fri, 20 Nov 2026 13:37:46 +0000</pubDate>
+      <description>[Nature Genetics]</description>
+    </item>
+    <item>
+      <title>Quantitative Donor Histology and Transcriptomics Link Pancreatic Composition and Precancers Across the Adult Lifespan</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.10.30.763196v1</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.10.30.763196v1</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Thu, 19 Nov 2026 20:44:21 +0100</pubDate>
+      <description>[bioRxiv] very nice work with super detailed segmentation of pancreatic tissue structures in GTEx</description>
+    </item>
+    <item>
+      <title>Robust research needs many lines of evidence</title>
+      <link>https://www.nature.com/articles/d41586-018-01023-3</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/d41586-018-01023-3</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Wed, 18 Nov 2026 20:32:41 +0100</pubDate>
+      <description>[Nature] a short read and a pertinent one for anyone designing a project - older commentary but very valid still</description>
+    </item>
+    <item>
+      <title>Local interactions drive hyperuniform tissue coverage during development</title>
+      <link>https://doi.org/10.1073/pnas.2620309123</link>
+      <guid isPermaLink="false">https://doi.org/10.1073/pnas.2620309123</guid>
+      <author>Ariadna Villanueva Marijuan</author>
+      <pubDate>Wed, 18 Nov 2026 16:52:13 +0100</pubDate>
+      <description>[Proceedings of the National Academy of Sciences] biophysical simulation of tissue branching in retina. They use persistent homology measures.</description>
+    </item>
+    <item>
+      <title>Sex-specific biological aging clocks across organs and omics</title>
+      <link>https://www.nature.com/articles/s41591-026-04662-6</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s41591-026-04662-6</guid>
+      <author>Iva Buljan</author>
+      <pubDate>Mon, 16 Nov 2026 09:29:38 +0100</pubDate>
+      <description>[Nature Medicine] Sex-specific biological aging clocks across organs and omics published in Nature Medicine</description>
+    </item>
+    <item>
+      <title>Biological age uncertainty reveals discordant aging and predicts human healthspan</title>
+      <link>https://www.medrxiv.org/content/10.64898/2026.09.26.26364091v3</link>
+      <guid isPermaLink="false">https://www.medrxiv.org/content/10.64898/2026.09.26.26364091v3</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Mon, 16 Nov 2026 09:01:22 +0100</pubDate>
+      <description>[medRxiv]</description>
+    </item>
+    <item>
+      <title>ClinicalAge, a framework for modelling ageing trajectories from longitudinal electronic health records in the UK: a model development and validation study</title>
+      <link>https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00083-X/fulltext</link>
+      <guid isPermaLink="false">https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00083-X/fulltext</guid>
+      <author>Ernesto Abila</author>
+      <pubDate>Fri, 13 Nov 2026 12:38:18 +0100</pubDate>
+      <description>[The Lancet]</description>
+    </item>
+    <item>
+      <title>Organelle Aging Predicts Human Disease</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.11.01.763400v1</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.11.01.763400v1</guid>
+      <author>Ernesto Abila</author>
+      <pubDate>Thu, 12 Nov 2026 16:25:14 +0100</pubDate>
+      <description>[bioRxiv]</description>
+    </item>
+    <item>
+      <title>Deciphering the gene-centric spatial dynamics across tissue and time with GeneSPOT</title>
+      <link>https://www.nature.com/articles/s41592-026-03308-2</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s41592-026-03308-2</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Tue, 10 Nov 2026 08:06:16 +0100</pubDate>
+      <description>[Nature Methods]</description>
+    </item>
+    <item>
+      <title>Multiscale multimodal integration of spatial omics through a deep generative model with CORAL</title>
+      <link>https://www.nature.com/articles/s41588-026-02821-6</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s41588-026-02821-6</guid>
+      <author>Lisa Kleissl</author>
+      <pubDate>Sun, 08 Nov 2026 14:49:35 +0100</pubDate>
+      <description>[Nature Genetics] Authors show that Cross-scale spatial Omics Registration and Analysis via graph Learning (CORAL), a probabilistic deep generative model, leverages graph attention to integrate diverse spatial transcriptomic, proteomic, metabolomic and epigenomic data across spatial scales.</description>
+    </item>
+    <item>
+      <title>A catalog of transcriptome genetic regulation in a consanguineous Middle Eastern biobank</title>
+      <link>https://www.nature.com/articles/s41588-026-02785-7</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s41588-026-02785-7</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Tue, 03 Nov 2026 10:44:06 +0100</pubDate>
+      <description>[Nature Genetics] a new biobank with PBMC RNA-seq and many other relevant physiological variables - unfortunately access looks complex and expensive</description>
+    </item>
+    <item>
+      <title>From WSIs to Bulk, Spatial and Single-Cell Transcriptomics via Multi-Scale Graph Neural Networks</title>
+      <link>https://arxiv.org/html/2610.41692</link>
+      <guid isPermaLink="false">https://arxiv.org/html/2610.41692</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Tue, 03 Nov 2026 09:41:44 +0000</pubDate>
+      <description>[arXiv]</description>
+    </item>
+    <item>
+      <title>Mantpy: a framework for extracellular matrix analysis in spatial proteomics</title>
+      <link>https://www.biorxiv.org/content/10.1101/2025.06.04.657781v5</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.1101/2025.06.04.657781v5</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Mon, 02 Nov 2026 09:00:11 +0100</pubDate>
+      <description>[bioRxiv] nice work and relevant to microanatomy and topocyte projects</description>
+    </item>
+    <item>
+      <title>Rare and common genetic variants shape single-cell immune gene expression</title>
+      <link>https://www.nature.com/articles/s41586-026-10721-2</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s41586-026-10721-2</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Thu, 29 Oct 2026 10:43:07 +0000</pubDate>
+      <description>[Nature] very nice resources, QTLs for 83% of genes (47% with rare variants) - other papers also ran chromatin and repeat QTLs</description>
+    </item>
+    <item>
+      <title>spora: A Unified Multimodal Dataset and Platform for Spatial Proteomics</title>
+      <link>https://arxiv.org/abs/2610.24002</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.24002</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Thu, 29 Oct 2026 09:38:15 +0100</pubDate>
+      <description>[arXiv] a kind-of homogenized atlas of multiplexed imaging from BioImageArchive some with paired H&amp;E (https://spora.bioimagearchive.org/projects/spora - as far as I can tell only with cancer samples so far</description>
+    </item>
+    <item>
+      <title>A review of self-supervised imaging phenotypes for genome-wide association studies</title>
+      <link>https://www.nature.com/articles/s42003-026-11199-4</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s42003-026-11199-4</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Tue, 27 Oct 2026 15:30:36 +0000</pubDate>
+      <description>[Communications Biology]</description>
+    </item>
+    <item>
+      <title>Fine-Grained and Reliable Cell Classification from Pathology Images</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.10.20.760347v1</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.10.20.760347v1</guid>
+      <author>Ernesto Abila</author>
+      <pubDate>Tue, 27 Oct 2026 13:18:13 +0100</pubDate>
+      <description>[bioRxiv] New cell segmentation model trained on the HEST-1k dataset with matched H&amp;E and Xenium profiles.</description>
+    </item>
+    <item>
+      <title>Multi-scale histology reveals localized ageing signatures in normal human colon</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.10.20.760359v1</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.10.20.760359v1</guid>
+      <author>Ernesto Abila</author>
+      <pubDate>Mon, 26 Oct 2026 11:19:57 +0100</pubDate>
+      <description>[bioRxiv]</description>
+    </item>
+    <item>
+      <title>SpatialZoomer: multi-scale feature analysis of spatial transcriptomics</title>
+      <link>https://www.nature.com/articles/s41551-026-01800-w</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s41551-026-01800-w</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Fri, 23 Oct 2026 12:57:31 +0200</pubDate>
+      <description>[Nature Biomedical Engineering]</description>
+    </item>
+    <item>
+      <title>CytoFormer: a molecularly supervised cell foundation model for histopathology cell classification</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S3117678X26000065?via%3Dihub</link>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S3117678X26000065?via%3Dihub</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Thu, 22 Oct 2026 08:21:06 +0200</pubDate>
+      <description>[Cell Press]</description>
+    </item>
+    <item>
+      <title>Foundation artificial intelligence models for health recognition by use of face photographs (FAHR-Face): a model development and validation study</title>
+      <link>https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00079-8/fulltext</link>
+      <guid isPermaLink="false">https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00079-8/fulltext</guid>
+      <author>Ernesto Abila</author>
+      <pubDate>Tue, 20 Oct 2026 13:30:50 +0200</pubDate>
+      <description>[The Lancet] A new foundational model (from the authors of the previous FaceAge paper) trained on 40 million facial photographs and fine-tuned on two different tasks: biological age estimation (FAHR-FaceAge (MAE of 5.1 years) and survival prediction (FAHR-FaceSurvival).</description>
+    </item>
+    <item>
+      <title>Multi-organ imaging genetics: towards an integrated view of brain, body and brain diseases</title>
+      <link>https://www.nature.com/articles/s41582-026-01276-x</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s41582-026-01276-x</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Tue, 20 Oct 2026 11:35:19 +0000</pubDate>
+      <description>[Nature Reviews Neurology] perhaps interesting</description>
+    </item>
+    <item>
+      <title>BigCell: Generating Gigapixel Whole-Slide Images</title>
+      <link>https://arxiv.org/abs/2610.14261v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.14261v1</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Mon, 19 Oct 2026 20:09:26 +0200</pubDate>
+      <description>[arXiv] @Samir &amp; @Tamas let's have a close look</description>
+    </item>
+    <item>
+      <title>lighteternal/biodecision-v2-4b</title>
+      <link>https://huggingface.co/lighteternal/biodecision-v2-4b</link>
+      <guid isPermaLink="false">https://huggingface.co/lighteternal/biodecision-v2-4b</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Mon, 19 Oct 2026 20:06:18 +0200</pubDate>
+      <description>a JEF-style model for mouse and rat pathology; plus a nice dataset it was trained on: https://huggingface.co/datasets/lighteternal/tissuedecision-data</description>
+    </item>
+    <item>
+      <title>Exploiting the GTEx resources to decipher the mechanisms at GWAS loci</title>
+      <link>https://link.springer.com/article/10.1186/s13059-020-02252-4</link>
+      <guid isPermaLink="false">https://link.springer.com/article/10.1186/s13059-020-02252-4</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Fri, 16 Oct 2026 08:13:52 +0000</pubDate>
+      <description>[Genome Biology] perhaps useful to have a close look, including in the supplementary tables</description>
+    </item>
+    <item>
+      <title>Beyond Sparse Captions: Aligning Slide-Level Text and Patch-Level Vision in Pathology</title>
+      <link>https://arxiv.org/abs/2610.17233</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.17233</guid>
+      <author>Ernesto Abila</author>
+      <pubDate>Thu, 15 Oct 2026 11:00:36 +0200</pubDate>
+      <description>[arXiv] CONCH update (CONCH-Z) with improved capabilities: zero-shot classification and improved patch level text similarities https://github.com/mahmoodlab/LIMIT Short- video: https://x.com/AI4Pathology/status/2110443796270047388</description>
+    </item>
+    <item>
+      <title>Metabolomic aging and mortality clocks based on ensemble learning identify systemic aging risk across the human life span in 18,476 individuals</title>
+      <link>https://www.science.org/doi/10.1126/scitranslmed.adz4815</link>
+      <guid isPermaLink="false">https://www.science.org/doi/10.1126/scitranslmed.adz4815</guid>
+      <author>Ernesto Abila</author>
+      <pubDate>Thu, 15 Oct 2026 10:33:32 +0200</pubDate>
+      <description>[Science Translational Medicine]</description>
+    </item>
+    <item>
+      <title>Genetic insights into biological mechanisms governing human ovarian ageing</title>
+      <link>https://www.nature.com/articles/s41586-021-03779-7</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s41586-021-03779-7</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Wed, 14 Oct 2026 15:11:27 +0000</pubDate>
+      <description>[Nature] a GWAS on age at menopause and polygenic risk scores that we may want to use in GTEx as soon as possible (may already be part of Ariadna's traits, not sure)</description>
+    </item>
+    <item>
+      <title>Written in development and lost in ageing: the grammar of cellular identity</title>
+      <link>https://www.nature.com/articles/s41586-026-10955-0?utm_source=substack&amp;utm_medium=email</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s41586-026-10955-0?utm_source=substack&amp;utm_medium=email</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Wed, 14 Oct 2026 14:11:07 +0200</pubDate>
+      <description>[Nature] probbaly a good review for everyone to read on some of the basics of aging but also in light of the latest research</description>
+    </item>
+    <item>
+      <title>Prevalent mesenchymal drift in aging and disease is reversed by partial reprogramming</title>
+      <link>https://www.cell.com/cell/fulltext/S0092-8674</link>
+      <guid isPermaLink="false">https://www.cell.com/cell/fulltext/S0092-8674</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Wed, 14 Oct 2026 14:10:00 +0200</pubDate>
+      <description>[Cell] probably an important paper formalizing what we and many others see in tissue: most tissues will drift towards a mesenchymal (fibroblast) identity with age</description>
+    </item>
+    <item>
+      <title>GRASS-MIL: graph-based representation and discovery of phenotype-associated spatial structures with multiple instance learning</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.10.08.757722v1?ct=</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.10.08.757722v1?ct=</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Wed, 14 Oct 2026 14:01:14 +0200</pubDate>
+      <description>[bioRxiv] let's have a close look, especially Shrestha and Tamas</description>
+    </item>
+    <item>
+      <title>Population-scale reconstruction of menopause dynamics reveals a physiological cliff at the final menstrual period</title>
+      <link>https://www.nature.com/articles/s41591-026-04614-0</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s41591-026-04614-0</guid>
+      <author>Andre Rendeiro</author>
+      <pubDate>Wed, 14 Oct 2026 13:57:32 +0200</pubDate>
+      <description>[Nature Medicine]</description>
+    </item>
     <item>
       <title>Spatially resolved contrastive analysis of perturbation-driven microenvironmental heterogeneity across tissues and conditions</title>
       <link>https://www.biorxiv.org/content/10.64898/2025.12.08.693051v2</link>
@@ -32,36 +352,12 @@
       <description>[Nature Methods] probably a key method/modeling framework for the Xenium data</description>
     </item>
     <item>
-      <title>Written in development and lost in ageing: the grammar of cellular identity</title>
-      <link>https://www.nature.com/articles/s41586-026-10955-0?utm_source=substack&amp;utm_medium=email</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s41586-026-10955-0?utm_source=substack&amp;utm_medium=email</guid>
-      <author>Andre Rendeiro</author>
-      <pubDate>Wed, 14 Oct 2026 12:11:09 +0000</pubDate>
-      <description>[Nature] probbaly a good review for everyone to read on some of the basics of aging but also in light of the latest research</description>
-    </item>
-    <item>
-      <title>Prevalent mesenchymal drift in aging and disease is reversed by partial reprogramming</title>
-      <link>https://www.cell.com/cell/fulltext/S0092-8674(25)00853-0</link>
-      <guid isPermaLink="false">https://www.cell.com/cell/fulltext/S0092-8674(25)00853-0</guid>
-      <author>Andre Rendeiro</author>
-      <pubDate>Wed, 14 Oct 2026 12:10:00 +0000</pubDate>
-      <description>[Cell] probably an important paper formalizing what we and many others see in tissue: most tissues will drift towards a mesenchymal (fibroblast) identity with age</description>
-    </item>
-    <item>
       <title>Systematic comparison of affinity plasma proteomic technologies across multiple cohorts reveals generalizability of proteomic prediction</title>
       <link>https://www.nature.com/articles/s41467-026-78443-7</link>
       <guid isPermaLink="false">https://www.nature.com/articles/s41467-026-78443-7</guid>
       <author>Andre Rendeiro</author>
       <pubDate>Wed, 14 Oct 2026 12:03:41 +0000</pubDate>
       <description>[Nature Communications] maybe an interesting technical comparison</description>
-    </item>
-    <item>
-      <title>GRASS-MIL: graph-based representation and discovery of phenotype-associated spatial structures with multiple instance learning</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.10.08.757722v1?ct=</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.10.08.757722v1?ct=</guid>
-      <author>Andre Rendeiro</author>
-      <pubDate>Wed, 14 Oct 2026 12:01:14 +0000</pubDate>
-      <description>[bioRxiv] let's have a close look, especially Shrestha and Tamas</description>
     </item>
     <item>
       <title>TechBio 3.0 closes the drug discovery loop with multimodal AI and generative chemistry</title>
@@ -72,19 +368,11 @@
       <description>[npj Drug Discovery] maybe an interesting perspective to dig into</description>
     </item>
     <item>
-      <title>Population-scale reconstruction of menopause dynamics reveals a physiological cliff at the final menstrual period</title>
-      <link>https://www.nature.com/articles/s41591-026-04614-0</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s41591-026-04614-0</guid>
-      <author>Andre Rendeiro</author>
-      <pubDate>Wed, 14 Oct 2026 11:57:33 +0000</pubDate>
-      <description>[Nature Medicine]</description>
-    </item>
-    <item>
       <title>Histology-aware Inference of Cell-cell Communication in Spatial Transcriptomics</title>
       <link>https://www.biorxiv.org/content/10.64898/2026.01.22.701166v3?ct=</link>
       <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.01.22.701166v3?ct=</guid>
       <author>Andre Rendeiro</author>
-      <pubDate>Tue, 13 Oct 2026 12:37:23 +0000</pubDate>
+      <pubDate>Tue, 13 Oct 2026 14:37:22 +0200</pubDate>
       <description>[bioRxiv]</description>
     </item>
     <item>
@@ -92,7 +380,7 @@
       <link>https://www.biorxiv.org/content/10.64898/2026.10.06.757132v1</link>
       <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.10.06.757132v1</guid>
       <author>Ernesto Abila</author>
-      <pubDate>Tue, 13 Oct 2026 12:25:55 +0000</pubDate>
+      <pubDate>Tue, 13 Oct 2026 14:25:55 +0200</pubDate>
       <description>[bioRxiv]</description>
     </item>
     <item>
@@ -100,7 +388,7 @@
       <link>https://www.medrxiv.org/content/10.64898/2026.05.11.26351978</link>
       <guid isPermaLink="false">https://www.medrxiv.org/content/10.64898/2026.05.11.26351978</guid>
       <author>Andre Rendeiro</author>
-      <pubDate>Thu, 08 Oct 2026 12:24:09 +0000</pubDate>
+      <pubDate>Thu, 08 Oct 2026 14:24:09 +0200</pubDate>
       <description>[medRxiv]</description>
     </item>
     <item>
@@ -116,7 +404,7 @@
       <link>https://www.nature.com/articles/s41591-026-04696-w</link>
       <guid isPermaLink="false">https://www.nature.com/articles/s41591-026-04696-w</guid>
       <author>Andre Rendeiro</author>
-      <pubDate>Tue, 06 Oct 2026 06:53:55 +0000</pubDate>
+      <pubDate>Tue, 06 Oct 2026 08:53:54 +0200</pubDate>
       <description>[Nature Medicine]</description>
     </item>
     <item>
@@ -124,7 +412,7 @@
       <link>https://www.biorxiv.org/content/10.64898/2026.09.23.753830v1</link>
       <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.09.23.753830v1</guid>
       <author>Andre Rendeiro</author>
-      <pubDate>Fri, 02 Oct 2026 11:07:08 +0000</pubDate>
+      <pubDate>Fri, 02 Oct 2026 13:07:07 +0200</pubDate>
       <description>[bioRxiv]</description>
     </item>
     <item>
@@ -132,7 +420,7 @@
       <link>https://www.biorxiv.org/content/10.64898/2026.09.18.752722v1</link>
       <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.09.18.752722v1</guid>
       <author>Andre Rendeiro</author>
-      <pubDate>Mon, 28 Sep 2026 11:23:41 +0000</pubDate>
+      <pubDate>Mon, 28 Sep 2026 13:23:40 +0200</pubDate>
       <description>[bioRxiv]</description>
     </item>
     <item>
@@ -140,7 +428,7 @@
       <link>https://www.nature.com/articles/s41467-026-77924-z</link>
       <guid isPermaLink="false">https://www.nature.com/articles/s41467-026-77924-z</guid>
       <author>Andre Rendeiro</author>
-      <pubDate>Mon, 28 Sep 2026 07:34:34 +0000</pubDate>
+      <pubDate>Mon, 28 Sep 2026 09:34:33 +0200</pubDate>
       <description>[Nature Communications] a prototypical simple blueprint for a methods paper, so if interested in computational methods have a look; further https://zenodo.org/records/17710588 has datasets that could be useful for topocyte @Simon</description>
     </item>
     <item>
@@ -172,7 +460,7 @@
       <link>https://www.nature.com/articles/s41591-026-04648-4</link>
       <guid isPermaLink="false">https://www.nature.com/articles/s41591-026-04648-4</guid>
       <author>Ernesto Abila</author>
-      <pubDate>Tue, 22 Sep 2026 20:38:11 +0000</pubDate>
+      <pubDate>Tue, 22 Sep 2026 22:38:09 +0200</pubDate>
       <description>[Nature Medicine]</description>
     </item>
     <item>
@@ -180,7 +468,7 @@
       <link>https://www.biorxiv.org/content/10.64898/2026.09.15.751768</link>
       <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.09.15.751768</guid>
       <author>Andre Rendeiro</author>
-      <pubDate>Tue, 22 Sep 2026 12:00:15 +0000</pubDate>
+      <pubDate>Tue, 22 Sep 2026 14:00:14 +0200</pubDate>
       <description>[bioRxiv] didn't see in detail but looks like very pertinent work addressing one well-known limitation of these approaches</description>
     </item>
     <item>
@@ -188,7 +476,7 @@
       <link>https://www.science.org/doi/10.1126/science.ady6372</link>
       <guid isPermaLink="false">https://www.science.org/doi/10.1126/science.ady6372</guid>
       <author>Andre Rendeiro</author>
-      <pubDate>Tue, 22 Sep 2026 11:59:13 +0000</pubDate>
+      <pubDate>Tue, 22 Sep 2026 13:59:13 +0200</pubDate>
       <description>[Science] interesting work on the sub-cellular real - nice to see a fresh take on this and potentially relevant for us and the whole LBI-NetMed</description>
     </item>
     <item>
@@ -196,7 +484,7 @@
       <link>https://www.nature.com/articles/s43018-026-01240-0</link>
       <guid isPermaLink="false">https://www.nature.com/articles/s43018-026-01240-0</guid>
       <author>Andre Rendeiro</author>
-      <pubDate>Tue, 22 Sep 2026 11:58:20 +0000</pubDate>
+      <pubDate>Tue, 22 Sep 2026 13:58:19 +0200</pubDate>
       <description>[Nature Cancer] a cytopathology foundation model (mostly blood/immune cells spread on glass); strange choice of baselines but looks like good work nonetheless</description>
     </item>
     <item>
@@ -204,7 +492,7 @@
       <link>https://www.nature.com/articles/s41514-026-00523-1</link>
       <guid isPermaLink="false">https://www.nature.com/articles/s41514-026-00523-1</guid>
       <author>Andre Rendeiro</author>
-      <pubDate>Tue, 22 Sep 2026 11:49:38 +0000</pubDate>
+      <pubDate>Tue, 22 Sep 2026 13:49:37 +0200</pubDate>
       <description>[npj Aging] cool paper, unfortunately no data</description>
     </item>
     <item>
@@ -518,294 +806,6 @@
       <author>arendeiro</author>
       <pubDate>Thu, 23 Jul 2026 11:53:24 +0200</pubDate>
       <description>worth having a look. https://github.com/HHenryD/TAP</description>
-    </item>
-    <item>
-      <title>Genetic trade-offs in fertility and longevity explain the maintenance of disease-associated alleles in humans</title>
-      <link>https://www.nature.com/articles/s41559-026-03140-z</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s41559-026-03140-z</guid>
-      <author>arendeiro</author>
-      <pubDate>Thu, 23 Jul 2026 11:17:58 +0200</pubDate>
-      <description>[Nature Ecology &amp;amp; Evolution] quite interesting paper, but also potentially useful to use the PGSs it uses</description>
-    </item>
-    <item>
-      <title>Leveraging multiplicity in biologically informed neural networks to uncover disease heterogeneity</title>
-      <link>https://doi.org/10.64898/2026.07.15.738681</link>
-      <guid isPermaLink="false">https://doi.org/10.64898/2026.07.15.738681</guid>
-      <author>Ariadna Villanueva Marijuan</author>
-      <pubDate>Thu, 23 Jul 2026 08:30:15 +0000</pubDate>
-      <description>[bioRxiv] graph neural network that predicts polygenic scores and uses integrated gradients to map trait-specific predictive signals to genes, biological processes or cellular components</description>
-    </item>
-    <item>
-      <title>Small-cohort GWAS discovery with AI over massive functional genomics knowledge graph</title>
-      <link>https://www.medrxiv.org/content/10.1101/2024.12.03.24318375v1</link>
-      <guid isPermaLink="false">https://www.medrxiv.org/content/10.1101/2024.12.03.24318375v1</guid>
-      <author>arendeiro</author>
-      <pubDate>Wed, 22 Jul 2026 16:28:13 +0200</pubDate>
-      <description>[medRxiv] did you ever have a proper look at this? it seems one can just plug in summary statistics from classical GWAS analysis... may be we are missing a nice opportunity where it may not be as hard to use this</description>
-    </item>
-    <item>
-      <title>GigaPath-Flash and GigaTIME-Flash: Efficient Pathology Foundation Models for Whole-Slide and Tumor Microenvironment Analysis</title>
-      <link>https://arxiv.org/abs/2607.18218</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2607.18218</guid>
-      <author>arendeiro</author>
-      <pubDate>Tue, 21 Jul 2026 22:00:20 +0200</pubDate>
-      <description>[arXiv]</description>
-    </item>
-    <item>
-      <title>Multi-modal atlas of lifestyle interventions reveals malleability of ageing-linked molecular features</title>
-      <link>https://www.biorxiv.org/content/10.1101/2025.08.30.673115v2</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.1101/2025.08.30.673115v2</guid>
-      <author>arendeiro</author>
-      <pubDate>Tue, 21 Jul 2026 21:34:24 +0200</pubDate>
-      <description>[bioRxiv]</description>
-    </item>
-    <item>
-      <title>AI-CURA, an automated LLM workflow for high-accuracy genetic variant classification</title>
-      <link>https://www.science.org/doi/10.1126/scitranslmed.adz4172</link>
-      <guid isPermaLink="false">https://www.science.org/doi/10.1126/scitranslmed.adz4172</guid>
-      <author>Lisa Kleissl</author>
-      <pubDate>Mon, 20 Jul 2026 08:47:45 +0200</pubDate>
-      <description>[Science Translational Medicine]</description>
-    </item>
-    <item>
-      <title>ALICE: Learning a General-Purpose Pathology Founda- tion Model from Vision, Vision-Language, and Slide-Level Experts</title>
-      <link>https://arxiv.org/pdf/2607.09526</link>
-      <guid isPermaLink="false">https://arxiv.org/pdf/2607.09526</guid>
-      <author>SSchindler</author>
-      <pubDate>Sat, 18 Jul 2026 11:09:44 +0200</pubDate>
-      <description>[arXiv] TLDR Knowledge distillation from all the major foundation models into a single new general purpose model. Seems to be very versatile.</description>
-    </item>
-    <item>
-      <title>Health system learning enables generalist neuroimaging models</title>
-      <link>https://www.nature.com/articles/s41591-026-04497-1</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s41591-026-04497-1</guid>
-      <author>arendeiro</author>
-      <pubDate>Fri, 17 Jul 2026 12:56:26 +0200</pubDate>
-      <description>[Nature Medicine] the latest in models for the radiology field</description>
-    </item>
-    <item>
-      <title>Network-driven discovery of repurposable drugs targeting hallmarks of aging</title>
-      <link>https://doi.org/10.1038/s43587-026-01161-8</link>
-      <guid isPermaLink="false">https://doi.org/10.1038/s43587-026-01161-8</guid>
-      <author>Ariadna Villanueva Marijuan</author>
-      <pubDate>Fri, 17 Jul 2026 10:59:25 +0200</pubDate>
-      <description>[Nature Aging]</description>
-    </item>
-    <item>
-      <title>Towards a decentralized future for open-science databases</title>
-      <link>https://www.nature.com/articles/s41588-026-02606-x</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s41588-026-02606-x</guid>
-      <author>arendeiro</author>
-      <pubDate>Tue, 14 Jul 2026 10:15:56 +0200</pubDate>
-      <description>[Nature Genetics] maybe relevant in light of SlideHub</description>
-    </item>
-    <item>
-      <title>TopoCellGen: Generating Histopathology Cell Topology with a Diffusion Model</title>
-      <link>https://arxiv.org/pdf/2412.06011</link>
-      <guid isPermaLink="false">https://arxiv.org/pdf/2412.06011</guid>
-      <author>SSchindler</author>
-      <pubDate>Mon, 13 Jul 2026 10:10:44 +0200</pubDate>
-      <description>[arXiv] TLDR: Very similar to Samirs idea of generating simplified versions (sketches) of a tissue in the first pass. In the case they generated the cell positions in a slide using a diffusion model and regularized the training using a topology derived loss term. Caveat: This will not scale to whole slide images due to computational constraints. Another note: They do not work with point clouds but with pixel grids (images).</description>
-    </item>
-    <item>
-      <title>Staining normalization in histopathology: Method benchmarking using multicenter dataset</title>
-      <link>https://www.nature.com/articles/s41598-026-40943-3</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s41598-026-40943-3</guid>
-      <author>Ernesto Abila</author>
-      <pubDate>Fri, 10 Jul 2026 20:32:36 +0200</pubDate>
-      <description>[Scientific Reports]</description>
-    </item>
-    <item>
-      <title>STAG: Biologically guided spatial transcriptomics prediction via hypergraph learning</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S1361841526002756?via%3Dihub</link>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1361841526002756?via%3Dihub</guid>
-      <author>Clemens Kohl</author>
-      <pubDate>Fri, 10 Jul 2026 17:21:02 +0200</pubDate>
-      <description>[Cell Press] hypergraph-based framework for spatial gene expression prediction from histology images. Works for 2D and pseudo-3D histology and incorporates structure/topology as well as long ranging relationships into the model.</description>
-    </item>
-    <item>
-      <title>Multimodal clocks of human aging</title>
-      <link>https://www.cell.com/cell/fulltext/S0092-8674(26)00460-5</link>
-      <guid isPermaLink="false">https://www.cell.com/cell/fulltext/S0092-8674(26)00460-5</guid>
-      <author>arendeiro</author>
-      <pubDate>Fri, 10 Jul 2026 14:26:11 +0200</pubDate>
-      <description>[Cell] looks like a great resource: https://cbb.cncb.ac.cn/abb/</description>
-    </item>
-    <item>
-      <title>Modeling patient tissues at molecular resolution with Eva</title>
-      <link>https://www.biorxiv.org/content/10.64898/2025.12.10.693553</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2025.12.10.693553</guid>
-      <author>arendeiro</author>
-      <pubDate>Wed, 08 Jul 2026 21:52:16 +0200</pubDate>
-      <description>[bioRxiv]</description>
-    </item>
-    <item>
-      <title>Generalized cell phenotyping for spatial proteomics with language-informed vision models</title>
-      <link>https://www.biorxiv.org/content/10.1101/2024.11.02.621624</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.1101/2024.11.02.621624</guid>
-      <author>arendeiro</author>
-      <pubDate>Tue, 07 Jul 2026 15:37:20 +0200</pubDate>
-      <description>[bioRxiv]</description>
-    </item>
-    <item>
-      <title>An Integrated Skin Cell Atlas Decodes the Pilosebaceous Unit</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0022202X2602662X?via%3Dihub</link>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0022202X2602662X?via%3Dihub</guid>
-      <author>Ernesto Abila</author>
-      <pubDate>Mon, 06 Jul 2026 14:36:55 +0200</pubDate>
-      <description>[Cell Press] Might be useful for the skin projects, ~820,000 cells from 34 public datasets together with visium HD data.</description>
-    </item>
-    <item>
-      <title>A deep learning framework for efficient pathology image analysis</title>
-      <link>https://www.nature.com/articles/s41467-026-74918-9</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s41467-026-74918-9</guid>
-      <author>YZheng</author>
-      <pubDate>Mon, 06 Jul 2026 10:49:12 +0200</pubDate>
-      <description>[Nature Communications] Select only useful patches for the model, significantly reducing computational workload.</description>
-    </item>
-    <item>
-      <title>Organ aging signatures in the plasma proteome track health and disease</title>
-      <link>https://www.nature.com/articles/s41586-023-06802-1</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s41586-023-06802-1</guid>
-      <author>arendeiro</author>
-      <pubDate>Thu, 02 Jul 2026 12:42:53 +0200</pubDate>
-      <description>[Nature] the paper I mentioned. And more recently: https://www.nature.com/articles/s41591-026-04446-y</description>
-    </item>
-    <item>
-      <title>Biological aging and generational shifts in early-onset cancer risk</title>
-      <link>https://www.nature.com/articles/s41591-026-04448-w</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s41591-026-04448-w</guid>
-      <author>arendeiro</author>
-      <pubDate>Wed, 01 Jul 2026 17:28:53 +0200</pubDate>
-      <description>[Nature Medicine] interesting case of age gaps across populations of different generations/decades</description>
-    </item>
-    <item>
-      <title>TopoMIL: Topology Improves Multiple Instance Learning in Diagnostic Microscopic Images</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.06.10.731443v1.full.pdf</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.06.10.731443v1.full.pdf</guid>
-      <author>SSchindler</author>
-      <pubDate>Tue, 30 Jun 2026 10:24:49 +0200</pubDate>
-      <description>[bioRxiv] After embedding tiles into some latent space with a foundation model they not only use the embeddings for downstream classification but also different topological descriptors of the points in the embedding space. Improves downstream performance for every dataset tested. Abstract Microscopic images of cells and tissues are central to disease diagnosis. In computational pathology, multiple instance learning (MIL) has emerged as a key paradigm for analyzing numerous images within a single patient s</description>
-    </item>
-    <item>
-      <title>Perceived age as clinically useful biomarker of ageing: cohort study</title>
-      <link>https://www.bmj.com/content/339/bmj.b5262</link>
-      <guid isPermaLink="false">https://www.bmj.com/content/339/bmj.b5262</guid>
-      <author>arendeiro</author>
-      <pubDate>Mon, 29 Jun 2026 09:55:51 +0200</pubDate>
-      <description>an older study but one we should all be aware of</description>
-    </item>
-    <item>
-      <title>Disparate privacy risks from medical AI</title>
-      <link>https://www.nature.com/articles/s41586-026-10688-0</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s41586-026-10688-0</guid>
-      <author>arendeiro</author>
-      <pubDate>Mon, 29 Jun 2026 09:41:56 +0200</pubDate>
-      <description>[Nature]</description>
-    </item>
-    <item>
-      <title>A Single-Cell Bioprinting Method to Reconstruct Native Cellular Microenvironments with Subcellular Resolution</title>
-      <link>https://www.biorxiv.org/content/10.1101/2024.02.01.578499v3</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.1101/2024.02.01.578499v3</guid>
-      <author>arendeiro</author>
-      <pubDate>Mon, 29 Jun 2026 09:07:03 +0200</pubDate>
-      <description>[bioRxiv] looks pretty cool</description>
-    </item>
-    <item>
-      <title>Meta-analysis of DNA methylation aging signatures in 17 human tissues</title>
-      <link>https://www.nature.com/articles/s43587-026-01164-5</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s43587-026-01164-5</guid>
-      <author>Lisa Kleissl</author>
-      <pubDate>Mon, 29 Jun 2026 08:39:54 +0200</pubDate>
-      <description>[Nature Aging]</description>
-    </item>
-    <item>
-      <title>Predicting Immune Biomarkers with MultiModal Mixture-of-Expert Pathology Foundation Models Empowers Precision Oncology</title>
-      <link>https://arxiv.org/abs/2606.18123</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2606.18123</guid>
-      <author>Ernesto Abila</author>
-      <pubDate>Thu, 25 Jun 2026 10:01:31 +0200</pubDate>
-      <description>[arXiv]</description>
-    </item>
-    <item>
-      <title>Aging disrupts spatiotemporal coordination in the cycling murine ovary</title>
-      <link>https://www.nature.com/articles/s43587-026-01140-z</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s43587-026-01140-z</guid>
-      <author>Lisa Kleissl</author>
-      <pubDate>Mon, 22 Jun 2026 16:22:01 +0200</pubDate>
-      <description>[Nature Aging] maybe helpful for Parijat. They use Slide-seq, a near-cellular spatial transcriptomics method, here we profile 22 mouse ovaries across the reproductive cycle and chronological ages, capturing 610,620 spots across 69 spatial profiles.</description>
-    </item>
-    <item>
-      <title>Single-cell spatial multi-omics molecular pathology enabled by SuperFocus</title>
-      <link>https://www.biorxiv.org/content/10.64898/2025.12.26.696575v2</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2025.12.26.696575v2</guid>
-      <author>arendeiro</author>
-      <pubDate>Fri, 19 Jun 2026 22:12:55 +0200</pubDate>
-      <description>[bioRxiv] have a look at this paper, in particular on how they train a model across scales/resolutions reusing features</description>
-    </item>
-    <item>
-      <title>An open competition for biomarkers of aging</title>
-      <link>https://www.nature.com/articles/s43587-026-01139-6</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s43587-026-01139-6</guid>
-      <author>arendeiro</author>
-      <pubDate>Fri, 19 Jun 2026 22:06:49 +0200</pubDate>
-      <description>[Nature Aging]</description>
-    </item>
-    <item>
-      <title>Towards autonomous medical artificial intelligence agents</title>
-      <link>https://www.nature.com/articles/s41586-026-10675-5</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s41586-026-10675-5</guid>
-      <author>Andre Rendeiro</author>
-      <pubDate>Fri, 19 Jun 2026 18:27:35 +0200</pubDate>
-      <description>[Nature]</description>
-    </item>
-    <item>
-      <title>Cellular architecture and neighborhood-informed virtual spatial tumor profiling from histopathology</title>
-      <link>https://www.cell.com/cell/fulltext/S0092-8674(26)00590-8</link>
-      <guid isPermaLink="false">https://www.cell.com/cell/fulltext/S0092-8674(26)00590-8</guid>
-      <author>Ernesto Abila</author>
-      <pubDate>Wed, 17 Jun 2026 12:17:21 +0200</pubDate>
-      <description>[Cell]</description>
-    </item>
-    <item>
-      <title>qdrant/qdrant at opensourceprojects.dev</title>
-      <link>https://github.com/qdrant/qdrant</link>
-      <guid isPermaLink="false">https://github.com/qdrant/qdrant</guid>
-      <author>arendeiro</author>
-      <pubDate>Tue, 16 Jun 2026 15:20:05 +0200</pubDate>
-      <description>may be worth having a look</description>
-    </item>
-    <item>
-      <title>Cerebellar aging is spatially heterogeneous and supports cognitive resilience in later life</title>
-      <link>https://www.nature.com/articles/s41593-026-02289-x</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02289-x</guid>
-      <author>arendeiro</author>
-      <pubDate>Tue, 16 Jun 2026 08:45:55 +0200</pubDate>
-      <description>[Nature Neuroscience] very interesting work on brain MRI focused on the cerebelum. Related work: https://www.nature.com/articles/s44220-024-00297-z and https://www.nature.com/articles/s41467-026-72940-5</description>
-    </item>
-    <item>
-      <title>Plasma proteomic signatures of cellular aging predict human disease</title>
-      <link>https://www.nature.com/articles/s41591-026-04446-y</link>
-      <guid isPermaLink="false">https://www.nature.com/articles/s41591-026-04446-y</guid>
-      <author>Lisa Kleissl</author>
-      <pubDate>Mon, 15 Jun 2026 20:32:33 +0200</pubDate>
-      <description>[Nature Medicine] Last author is the speaker from last years Landsteiner lecture. They developed machine learning models to estimate the biological age of over 40 cell types from plasma proteomics.</description>
-    </item>
-    <item>
-      <title>An integrated multimodal pan-organ atlas of the female reproductive system across the lifespan contextualises gynaecological pathologies</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.06.10.731198v1</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.06.10.731198v1</guid>
-      <author>Ernesto Abila</author>
-      <pubDate>Mon, 15 Jun 2026 19:36:25 +0200</pubDate>
-      <description>[bioRxiv]</description>
-    </item>
-    <item>
-      <title>Persistent stromal reprogramming defines incomplete mucosal healing and predicts therapeutic response in ulcerative colitis</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.06.09.730670v1</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.06.09.730670v1</guid>
-      <author>Andre Rendeiro</author>
-      <pubDate>Mon, 15 Jun 2026 17:35:54 +0200</pubDate>
-      <description>[bioRxiv]</description>
     </item>
   </channel>
 </rss>

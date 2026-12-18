@@ -94,3 +94,56 @@ table {
 #content [id^="art-"] {
     scroll-margin-top: 70px;
 }
+/* ---------- mobile fixes ---------- */
+
+/* long unbreakable strings (bare URLs, DOIs, identifiers) wrap instead of widening the page */
+.container-lg {
+    overflow-wrap: anywhere;
+}
+.container-lg pre, .container-lg pre code {
+    overflow-wrap: normal; /* code blocks keep their own horizontal scroll */
+}
+/* media never wider than its column */
+.container-lg img, .container-lg iframe, .container-lg video, .container-lg svg {
+    max-width: 100%;
+}
+/* wide tables scroll inside their own box */
+@media (max-width: 767.98px) {
+    .container-lg table {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
+/* collapsed navbar (below the lg breakpoint) */
+@media (max-width: 991.98px) {
+    .navbar.fixed-top .navbar-collapse {
+        max-height: calc(100vh - 60px);
+        overflow-y: auto;
+    }
+    /* page links: full-width tap targets separated by thin rules */
+    .navbar.fixed-top .navbar-nav.me-auto {
+        margin-top: .5rem;
+        border-top: 1px solid var(--bs-border-color);
+    }
+    .navbar.fixed-top .navbar-nav.me-auto .nav-link {
+        padding: .6rem .25rem;
+        border-bottom: 1px solid var(--bs-border-color);
+    }
+    /* social icons: one evenly spaced row with larger tap targets */
+    .navbar.fixed-top .navbar-nav.flex-row {
+        justify-content: space-around;
+        padding: .5rem 0;
+        font-size: 1.25rem;
+        border-bottom: 1px solid var(--bs-border-color);
+    }
+    .navbar.fixed-top form[role="search"] {
+        margin: .75rem 0;
+    }
+    .navbar.fixed-top .dropdown-toggle {
+        padding: .5rem .25rem;
+    }
+}

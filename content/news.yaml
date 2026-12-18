@@ -5,6 +5,21 @@ news:
   content: "News from our lab:"
   outro: ""
   news:
+    - date: 2026-12-18
+      title: "Andre speaks at the Single-Cell Omics for Precision Medicine symposium in Florence"
+      description: |
+        <p>Andre was an invited speaker at the 2nd edition of the <a href="https://www.bio.unifi.it/article-884.html">"Single-Cell Omics for Precision Medicine"</a> symposium, held on December 18th at the Auditorium CTO of the Careggi University Hospital in Florence, Italy, and organized by the Department of Experimental and Clinical Biomedical Sciences "Mario Serio" of the University of Florence.</p>
+        <p>In the session "Cells in Context: Spatial Organization and Cellular Interactions in Health and Disease", Andre gave the talk "Understanding biological aging across scales". He presented how we use histology and spatial omics to measure how tissues age, from our <a href="http://dx.doi.org/10.1038/s41591-026-04566-5">tissue clocks</a> to the microanatomical domains found by <a href="https://doi.org/10.1101/2025.10.13.682110">H&E-UTAG</a>.</p>
+        <p>Thank you to the organizers especially Matteo Benelli for the invitation and Letizia de Chiara for the perfect organization!</p>
+      img: 2026-12-18-single_cell_omics_florence.webp
+      img_alt: "Poster and programme of the 2026 Single-Cell Omics for Precision Medicine symposium in Florence"
+    - date: 2026-12-14
+      title: "Lab Christmas dinner"
+      description: |
+        <p>We closed the year with our lab Christmas dinner in Vienna, with good food and great company.</p>
+        <p>It was a wonderful way to celebrate a year full of exciting science together. Thank you everyone especially Samir for organizing, and happy holidays!</p>
+      img: 2026-12-14-lab_christmas_dinner.webp
+      img_alt: "The team smiling around a long table full of food at the lab Christmas dinner"
     - date: 2026-12-09
       title: "Andre writes about aging research for the Young Academy blog in Der Standard"
       description: |

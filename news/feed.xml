@@ -6,7 +6,19 @@
     <description>Recent news from the Rendeiro Lab</description>
     <language>en-us</language>
     <atom:link href="https://rendeiro.group/news/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 16:49:23 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:24:48 -0000</lastBuildDate>
+    <item>
+      <title>Andre speaks at the Single-Cell Omics for Precision Medicine symposium in Florence</title>
+      <guid isPermaLink="false">Andre speaks at the Single-Cell Omics for Precision Medicine symposium in Florence2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 -0000</pubDate>
+      <description>Andre was an invited speaker at the 2nd edition of the "Single-Cell Omics for Precision Medicine" symposium, held on December 18th at the Auditorium CTO of the Careggi University Hospital in Florence, Italy, and organized by the Department of Experimental and Clinical Biomedical Sciences "Mario Serio" of the University of Florence. In the session "Cells in Context: Spatial Organization and Cellular Interactions in Health and Disease", Andre gave the talk "Understanding biological aging across sc</description>
+    </item>
+    <item>
+      <title>Lab Christmas dinner</title>
+      <guid isPermaLink="false">Lab Christmas dinner2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 -0000</pubDate>
+      <description>We closed the year with our lab Christmas dinner in Vienna, with good food and great company. It was a wonderful way to celebrate a year full of exciting science together. Thank you everyone especially Samir for organizing, and happy holidays!</description>
+    </item>
     <item>
       <title>Andre writes about aging research for the Young Academy blog in Der Standard</title>
       <guid isPermaLink="false">Andre writes about aging research for the Young Academy blog in Der Standard2026-12-09</guid>
@@ -144,18 +156,6 @@
       <guid isPermaLink="false">We took part in the Vienna City Marathon2026-04-19</guid>
       <pubDate>Sun, 19 Apr 2026 00:00:00 -0000</pubDate>
       <description>For the first time our team ran together in the Vienna City Marathon relay. CeMM was the proud sponsor of the race and it was great to meet and run with colleagues from the institute! Yimin, Lisa, Tamas and Andre together ran the 42 km in 4 hours and 11 minutes. We finished with a nice photo at the MuseumsQuartier - thanks everyone for joining and doing your best!</description>
-    </item>
-    <item>
-      <title>Samir and Yimin took part in the 2026 SpatialData hackathon</title>
-      <guid isPermaLink="false">Samir and Yimin took part in the 2026 SpatialData hackathon2026-04-15</guid>
-      <pubDate>Wed, 15 Apr 2026 00:00:00 -0000</pubDate>
-      <description>The event held in Padova, Italy over 4 days focused on SpatialData, the basic data structure underlying spatially resolved data within the scverse ecosystem. SpatialData also underlies WSIData, the data object LazySlide uses for whole slide image analysis. The hackathon had an ambitious program , with themes including design modernization, bioconducted compatibility, and visualization. Samir and Yimin focused both on SpatialData design and its modernization. Thank you to the organizers and to th</description>
-    </item>
-    <item>
-      <title>Andre elected to the Young Academy of the Austrian Academy of Sciences</title>
-      <guid isPermaLink="false">Andre elected to the Young Academy of the Austrian Academy of Sciences2026-03-26</guid>
-      <pubDate>Thu, 26 Mar 2026 00:00:00 -0000</pubDate>
-      <description>Andre has been elected as a member of the Young Academy of the Austrian Academy of Sciences (ÖAW) . The Young Academy brings together excellent early-career scientists from diverse disciplines to contribute to the Austrian scientific landscape and engage in interdisciplinary exchange and outreach. We are honored by this recognition and look forward to contributing to the Academy's mission.</description>
     </item>
   </channel>
 </rss>

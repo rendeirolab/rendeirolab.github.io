@@ -297,9 +297,9 @@ news:
       img: 2025-11-21-Ernesto_cytodata.webp
       img_alt: "Ernesto standing next to his two posters at the Cytodata 2025 Symposium"
     - date: 2025-11-20
-      title: "Andre gave a talk at the 2nd European CyTOF conference"
+      title: "Andre gave a talk at the 2nd European CyTOF Congress"
       description: |
-        <p>Andre gave a keynote talk on 'Leveraging spatial biology insights across anatomical scales' at the 2nd European CyTOF conference which took place in Vienna</p>
+        <p>Andre gave a keynote talk on 'Leveraging spatial biology insights across anatomical scales' at the <a href="https://corefacilities.meduniwien.ac.at/en/about-us/events/detail/2nd-european-cytof-congress-in-vienna-nov-2025/">2nd European CyTOF Congress</a> which took place in Vienna.</p>
         <p>It was a very nice conference full of exciting use cases of high-dimensional and spatial data as well as nice applications of it.</p>
         <p>Thank you for the organizers, in particular Lena Mueller for the invitation.</p>
       img: null
@@ -683,8 +683,8 @@ news:
       description: "The two packages form a new, modular and scalable framework for whole slide image analysis, bringing the interoperability, efficiency, and familiarity of single-cell analysis in scverse: <a href='https://github.com/RendeiroLab/LazySlide'>gh.com/RendeiroLab/LazySlide</a>, <a href='https://github.com/RendeiroLab/WSIData'>gh.com/RendeiroLab/WSIData</a>."
       img: 2024-10-02-Lazyslide.webp
       img_alt: The LazySlide logo with a sloth lying belly down on a moon, all inside a glass slide with a barcode.
-    - date: 2024-10-04
-      title: "Andre gave a talk at the IX Siena Immunooncology Think Tank in Siena, Italy"
+    - date: 2024-10-05
+      title: "Andre gave a talk at the VIII Siena NIBIT Foundation Think Tank in Siena, Italy"
       description: "Thank you so much for the invitation to this small and tight community, in particular to Zlatko Trajanoski!"
       img: null
       img_alt: null
@@ -713,13 +713,13 @@ news:
       description: "The dataset of histological slides from the GTEx project that has been balanced for 3 major factors (organ, sex, and age bracket) that may be useful to train models in supervised or self-supervised modes. <a href='https://zenodo.org/doi/10.5281/zenodo.13330658'>https://zenodo.org/doi/10.5281/zenodo.13330658</a>"
       img: null
       img_alt: null
-    - date: 2024-06-29
-      title: "Andre gave a talk at the VitaDAO minisymposium: 'Aging across scales and systems' in Vienna, Austria"
+    - date: 2024-06-21
+      title: "Andre gave a talk at the Vienna Aging Minisymposium: 'Aging across scales and systems' in Vienna, Austria"
       description: "Thank you to Mikolaj Ogrodnik and Alexis Lomakin for organizing!"
       img: null
       img_alt: null
     - date: 2024-05-31
-      title: "Andre gave a talk at the Department of Mathematics of the University of Oxford, UK"
+      title: "Andre gave a talk at the Computational Biology Seminars of the Department of Computer Science of the University of Oxford, UK"
       description: "Thank you for the invitation!"
       img: null
       img_alt: null
@@ -749,7 +749,7 @@ news:
       img: null
       img_alt: null
     - date: 2024-01-21
-      title: "Andre gave a talk at the Keystone Symposia on Single-Cell Biology: Tissue Genomics, Technologies and Disease, Whistler, Canada"
+      title: "Andre gave a talk at the Keystone Symposia on Single-Cell Biology: Tissue Genomics, Technologies and Disease, Vancouver, Canada"
       description: "It was an amazing conference!"
       img: null
       img_alt: null

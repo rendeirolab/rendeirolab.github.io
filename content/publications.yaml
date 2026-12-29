@@ -5,6 +5,15 @@ publications:
   content: ""
   outro: ""
   publications:
+    10.64898/2026.12.23.776411:
+      authors: "Michael A Schoeber, Ariadna Villanueva, Matthias Anagho-Mattanovich, Venu Thatikonda, Philipp Leippe, André F. Rendeiro, Giulio Superti-Furga"
+      title: "Systematic collateral repression challenges gene-level interpretation of CRISPRi screens"
+      publisher: "BioRxiv"
+      year: 2026
+      type: preprint
+      description: null
+      resources: null
+      highlight: false
     10.1038/s43587-026-01247-3:
       authors: "Sarah Dobner, Lisa Kleissl, Fanni Tóth, Robert L. Paxton, Irena Yordanova, Kveta Brazdilova, Cedric Vanluyten, Aleksandra Aizenshtadt, Hanna Tóth, Jake Burton, Aglaja Kopf, Vera Belyaeva, Katharina Ferencevic, Dunja A. Al-Nuaimi, Mauriz A. Lichtenstein, Georg E. Winter, André F. Rendeiro, Christoph Bock, Joanna Kalucka, Stefan Krauss, Selma Osmanagic-Myers, Laurens J. Ceulemans, Georg Stary, Abdel Rahman Abdel Fattah, Laura P. M. H. de Rooij"
       title: "Uncovering the transcriptional hallmarks of endothelial cell aging via integrated single-cell analysis"
